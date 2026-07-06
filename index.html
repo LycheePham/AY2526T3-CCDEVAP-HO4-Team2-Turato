@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dice Dashboard</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <h1>Dice Dashboard</h1>
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <h3>Frequency of Dice Rolls</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <div class="col-md-4">
+                <h3>Dice Results Over Time</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <div class="col-md-4">
+                <h3>Even vs Odd Rolls</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="chart.js"></script>
+</body>
+</html>
